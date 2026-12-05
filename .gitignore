@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tsbuildinfo
+frontend/node_modules/
+frontend/dist/
+backend/workspaces/jobs/
+backend/workspaces/env_cache/
+backend/workspaces/uploads/
+backend/target_repos/
+.impeccable/
+PRODUCT.md
+DESIGN.md
+.env

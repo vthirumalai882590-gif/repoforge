@@ -1,0 +1,39 @@
+:root {
+  /* Cleanroom Metrology Ground & Surfaces */
+  --bg-paper: #f4f5f0;
+  --bg-surface: #ffffff;
+  --bg-subtle: #ebede6;
+  --bg-specimen: #121417;
+  --bg-specimen-elevated: #1b1e23;
+
+  /* Ink & Rules */
+  --ink-primary: #121417;
+  --ink-secondary: #434952;
+  --ink-muted: #5a616d;
+  --ink-inverse: #f4f5f0;
+  --ink-inverse-muted: #a6b0bd;
+  --border-hairline: #d3d7cd;
+  --border-strong: #121417;
+  --border-specimen: #2a2f38;
+
+  /* Metrology Signal Accents (WCAG AA Checked) */
+  --signal-defect: #c83a10;
+  --signal-defect-bright: #e5481b;
+  --signal-defect-tint: #fdebe5;
+  --signal-pass: #0d7a5a;
+  --signal-pass-bright: #10946d;
+  --signal-pass-tint: #e4f4ee;
+  --signal-spec: #1647d6;
+  --signal-spec-tint: #e8eefc;
+
+  /* Typography */
+  --font-sans: "Archivo Variable", "Archivo", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Shadows & Radii */
+  --shadow-sheet: 0 10px 28px -12px rgba(18, 20, 23, 0.12);
+  --shadow-specimen: 0 18px 40px -16px rgba(18, 20, 23, 0.34);
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+}
